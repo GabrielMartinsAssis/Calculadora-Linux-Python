@@ -1,0 +1,28 @@
+Comandos utilizados na Segunda Etapa do projeto (calculadora.sh)
+==================================================================
+
+Item 3 - Alterar as permissões do arquivo para torná-lo executável:
+$ chmod +x calculadora.sh
+
+Item 4 - Definir as permissões: proprietário com permissão de escrita
+(e execução) e os outros apenas com permissão de leitura:
+$ chmod 744 calculadora.sh
+
+# Conferindo o resultado das permissões:
+$ ls -l calculadora.sh
+-rwxr--r-- 1 usuario usuario 1102 ago 17 14:58 calculadora.sh
+# rwx (dono: leitura, escrita e execução) | r-- (grupo: leitura) | r-- (outros: leitura)
+
+Item 5 - Executar o script da calculadora:
+$ ./calculadora.sh
+
+===== Calculadora Simples =====
+Digite o primeiro número: 10
+Digite o segundo número: 5
+Escolha a operação:
+1) Soma (+)
+2) Subtração (-)
+3) Multiplicação (*)
+4) Divisão (/)
+Opção: 1
+Resultado: 10 + 5 = 15
